@@ -174,7 +174,7 @@ Good next steps if you want to make this project even stronger:
 - create a Jupyter notebook demo
 - package experiments more cleanly for reproducibility
 
-## Resume-style summary
+## Summary
 
 Implemented a binary classification neural network from scratch in Python/NumPy for breast cancer diagnosis, including manual forward propagation, backpropagation, ReLU activations, sigmoid output, and L2 regularization. Preprocessed 30-feature clinical data, trained on 100 samples, and evaluated on 469 held-out cases, achieving **97.01% test accuracy**. Benchmarked the model against a logistic regression baseline (**97.44% accuracy**) and evaluated performance using precision, recall, F1 score, confusion matrix, and training loss curves.
 
